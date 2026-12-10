@@ -9,7 +9,7 @@ I build and support live software for schools and businesses: not tutorial clone
 
 | Product | What it does | Stack |
 | --- | --- | --- |
-| **SchoolPortal** *(private codebase)* | Multi-tenant school-management SaaS — each school gets its own branded portal with its own students, staff, results, fees and parents, isolated at the database level (Postgres row-level security) | Next.js 16 · React 19 · PostgreSQL/Neon · Drizzle · Paystack · Resend |
+| **SchoolPortal** *(Founder & Owner — my own product; private codebase)* | Multi-tenant school-management SaaS — each school gets its own branded portal with its own students, staff, results, fees and parents, isolated at the database level (Postgres row-level security) | Next.js 16 · React 19 · PostgreSQL/Neon · Drizzle · Paystack · Resend |
 | **[AlphaHRMS](https://github.com/towbeedaniels/alphahrms)** → [HRMS Africa](https://hrmsafrica.vercel.app) | HR platform covering the full employee lifecycle — departments, leave, attendance, recruitment, performance, expenses, payroll, reports | React 19 · Express 5 · Prisma · PostgreSQL · Turborepo |
 | **[AlphaExam](https://github.com/towbeedaniels/AlphaExam)** | Online exam platform — question banks (12 types), tests, proctoring, results, analytics and verifiable certificates | Next.js · Auth.js · Prisma/PostgreSQL · Turborepo/pnpm |
 | **[AlphaERP](https://github.com/towbeedaniels/AlphaERP)** | A modular ERP built as services — web app, CMMS/facilities API, a Go financial engine and a sync gateway, with a Nigeria country pack | React/Vite · NestJS · Go · PostgreSQL · CouchDB · Redis |
@@ -39,4 +39,5 @@ I build and support live software for schools and businesses: not tutorial clone
 
 - Portfolio: [oluwatobidanielsodiya.netlify.app](https://oluwatobidanielsodiya.netlify.app)
 - X (Twitter): [@luwatobidaniels](https://x.com/luwatobidaniels)
+- LinkedIn: [Oluwatobi Daniel Sodiya](https://www.linkedin.com/in/oluwatobi-daniel-sodiya-865ab243b/)
 - The featured repositories below are the fastest way to see the work — start there.
