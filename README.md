@@ -16,10 +16,13 @@ I build and support live software for schools and businesses: not tutorial clone
 | **[FreeMeet](https://github.com/towbeedaniels/freemeet)** → [freemeet-silk.vercel.app](https://freemeet-silk.vercel.app) | Free video meetings with no signup and no downloads — share a link and meet. Host controls: room lock/passcode, mute, kick, chat, reactions | Next.js 16 · LiveKit (WebRTC) · Tailwind CSS 4 |
 | **[Tech Visualizer](https://github.com/towbeedaniels/tech-visualizer)** → [tech-visualizer.vercel.app](https://tech-visualizer.vercel.app) | “TechSpy” — paste any website URL to fingerprint the tech stack it is built with, plus its title, description and SSL status | Next.js · Cheerio · Lucide |
 
-## Also shipped for clients
+## My own product
+
+- **[TradeGrid Naija](https://tradegridnaija.vercel.app)** — *Founder & Owner.* I built this for myself: a store-management PWA for Nigerian small businesses, market traders and multi-branch retailers — inventory, sales, expenses, *gbese* debt tracking and OPay payments. *(Codebase private; product live.)*
+
+## Also shipped at Alpha Mead
 
 - **[FM Tutor Portal](https://fmtutorportal.vercel.app)** — IFMA-affiliated facilities-management training & certification (Alpha Mead Training Centre), delivered online across Africa.
-- **[TradeGrid Naija](https://tradegridnaija.vercel.app)** — store-management PWA for Nigerian traders: inventory, sales, expenses, *gbese* debt tracking and OPay payments.
 - **[AMG Help Desk](https://amghelpdesk.vercel.app)** — facility service-request portal for Alpha Mead Group (Lagos & Abuja); submit and track a request privately by link, no sign-in needed.
 
 ## How I work
