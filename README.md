@@ -1,6 +1,6 @@
 # Oluwatobi Daniels
 
-**Technology Application Support Manager** — Lagos, Nigeria 🇳🇬
+**Technology Application Support Manager at Alpha Mead Group** — Lagos, Nigeria 🇳🇬
 I build and support live software for schools and businesses: not tutorial clones, but deployed products people actually use every day.
 
 🌐 Portfolio: [oluwatobidanielsodiya.netlify.app](https://oluwatobidanielsodiya.netlify.app)
@@ -35,4 +35,5 @@ I build and support live software for schools and businesses: not tutorial clone
 ## Find me
 
 - Portfolio: [oluwatobidanielsodiya.netlify.app](https://oluwatobidanielsodiya.netlify.app)
-- The pinned repositories below are the fastest way to see the work — start there.
+- X (Twitter): [@luwatobidaniels](https://x.com/luwatobidaniels)
+- The featured repositories below are the fastest way to see the work — start there.
